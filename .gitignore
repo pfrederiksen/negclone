@@ -21,3 +21,8 @@ fingerprint_*.json
 
 # Auth tokens
 .negclone/
+
+# Test artifacts
+.coverage
+coverage.xml
+htmlcov/
